@@ -6,6 +6,7 @@
 
 df-messenger {
   /* Chat message colors */
+  font-family: 'Plus Jakarta Sans', sans-serif;
 
   --df-messenger-bot-message: #EFF7FF;
   --df-messenger-user-message: #D4EBFF;
