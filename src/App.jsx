@@ -4,6 +4,7 @@ import './App.css'
 import './PortfolioTypography.css'
 import aboutPhoto from './aboutme.jpeg'
 import PortfolioChatbot from './PortfolioChatbot.jsx'
+import AllCareDetails from './AllCareDetails.jsx'
 const projects = [
   ['Pet Heaven', 'Web', 'A web application for a pet charity that connects prospective adopters with cats and dogs in need of a home. It supports adoption applications and pet surrender requests.', 'React · jQuery · MySQL'],
   ['Home Cleaning Website', 'Web', 'A service website that helps a home cleaning business present and manage its offerings, making it easier for customers to explore services and enquire about bookings.', 'HTML · CSS · JavaScript · Java · Spring Boot · PL/SQL'],
@@ -110,6 +111,9 @@ export default function App() {
 const [filter, setFilter] = useState('All')
 const visibleProjects = filter === 'Games' ? [] : projects
 const visibleGames = filter === 'Web' ? [] : games
+  if (window.location.pathname.replace(/\/$/, '') === '/projects/allcare') {
+    return <><AllCareDetails demos={allCareDemos} DemoVideo={DemoVideo} /><PortfolioChatbot emailHref={contactLinks.find(({ label }) => label === 'Email')?.href} /></>
+  }
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
@@ -153,6 +157,7 @@ const visibleGames = filter === 'Web' ? [] : games
                 Flutter mobile app.
               </p>
               <Tags tools="React · Flutter · Firebase · Firestore" />
+              <a className="button ac-case-link" href="/projects/allcare">View project details <span aria-hidden="true">↗</span></a>
             </div>
             <figure className="feature-art">
               <div className="mockup" aria-hidden="true">
@@ -165,14 +170,7 @@ const visibleGames = filter === 'Web' ? [] : games
               <figcaption>AllCare concept preview</figcaption>
             </figure>
           </article>
-          {allCareDemos.length > 0 && (
-            <section className="allcare-demos" aria-labelledby="allcare-demos-title">
-              <h3 id="allcare-demos-title">Watch AllCare in action</h3>
-              <div className="allcare-demo-grid">
-                {allCareDemos.map(([file, label]) => <DemoVideo key={file} file={file} label={label} />)}
-              </div>
-            </section>
-          )}
+          
           <div className="projects-head">
             <h2>Explore more projects</h2>
             <div className="filters" role="group" aria-label="Filter more projects">
