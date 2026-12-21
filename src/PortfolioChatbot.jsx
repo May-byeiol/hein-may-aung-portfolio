@@ -41,7 +41,7 @@ export default function PortfolioChatbot() {
             background-color: #87CEFA !important;
 
             background-image:
-              url('/chatbot-logo.png?v=7') !important;
+              url('/chatbot-logo.png?v=10') !important;
 
             background-size: cover !important;
             background-position: center !important;
@@ -175,7 +175,7 @@ export default function PortfolioChatbot() {
       chat-title="Hein May | Portfolio Assistant"
       agent-id="a284b6b6-18a4-473b-827d-d20af15670a7"
       language-code="en"
-      chat-icon="/chatbot-logo.png?v=7"
+      chat-icon="/chatbot-logo.png?v=10"
     ></df-messenger>
   )
 }
