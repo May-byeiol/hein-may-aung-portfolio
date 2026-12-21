@@ -1,0 +1,71 @@
+
+/* ====================================
+   HEIN MAY PORTFOLIO ASSISTANT
+   LIGHT BLUE THEME
+==================================== */
+
+df-messenger {
+  /* Chat message colors */
+
+  --df-messenger-bot-message: #EFF7FF;
+  --df-messenger-user-message: #D4EBFF;
+
+  /* Header and button colors */
+
+  --df-messenger-button-titlebar-color: #87CEFA;
+  --df-messenger-button-titlebar-font-color: #173B60;
+
+  /* Chat background */
+
+  --df-messenger-chat-background-color: #FFFFFF;
+
+  /* Text colors */
+
+  --df-messenger-font-color: #243B53;
+
+  /* Input box */
+
+  --df-messenger-input-box-color: #FFFFFF;
+  --df-messenger-input-font-color: #243B53;
+  --df-messenger-input-placeholder-font-color: #8CA3B8;
+
+  /* Icons */
+
+  --df-messenger-send-icon: #3182CE;
+  --df-messenger-minimized-chat-close-icon-color: #173B60;
+
+  /* Position */
+
+  display: block;
+  position: fixed;
+
+  right: 24px;
+  bottom: 24px;
+
+  z-index: 99999;
+
+  /* Remove external shadows */
+
+  box-shadow: none !important;
+  filter: none !important;
+
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+/* Tablet responsive */
+
+@media screen and (max-width: 768px) {
+  df-messenger {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+/* Mobile responsive */
+
+@media screen and (max-width: 480px) {
+  df-messenger {
+    right: 12px;
+    bottom: 12px;
+  }
+}
